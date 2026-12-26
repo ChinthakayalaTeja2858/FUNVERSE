@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUNVERSE - Digital Entertainment Zone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🎮 FUNVERSE</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to <span>FUNVERSE</span></h1>
+        <p>Your ultimate digital entertainment zone!</p>
+        <p>Play games, challenge yourself and have fun.</p>
+        <a href="#games" class="play-btn">Explore Games</a>
+    </section>
+
+    <section class="games-section" id="games">
+        <h2>Explore Our Games</h2>
+        <p class="subtitle">Choose your favourite game and start playing!</p>
+
+        <div class="game-container">
+
+            <div class="game-card">
+                <div class="game-icon">🎬</div>
+                <h3>Emoji Movie Challenge</h3>
+                <p>Guess movies using emojis.</p>
+                <button onclick="startGame('movie')">Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <div class="game-icon">🧠</div>
+                <h3>Entertainment Quiz</h3>
+                <p>Test your entertainment knowledge.</p>
+                <button onclick="startGame('quiz')">Play Now</button>
+            </div>
+           
+            <div class="game-card">
+                <div class="game-icon">🐍🎲</div>
+                <h3>Snakes and Ladders</h3>
+                <p>Roll the dice, climb ladders and avoid snakes!</p>
+                <button onclick="startGame('snakes')">Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <div class="game-icon">🧩</div>
+                <h3>Memory Challenge</h3>
+                <p>Remember the colour sequence.</p>
+                <button onclick="startGame('memory')">Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <div class="game-icon">🎡</div>
+                <h3>Spin the Wheel</h3>
+                <p>Spin for a random challenge.</p>
+                <button onclick="startGame('wheel')">Play Now</button>
+            </div>
+            
+            <div class="game-card">
+                <div class="game-icon">🎬</div>
+                <h3>Tollywood Picture Challenge</h3>
+                <p>Guess Telugu movies and actors through image clues!</p>
+                <button onclick="startGame('tollywood')">Play Now</button>
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About FUNVERSE</h2>
+        <p>
+            FUNVERSE is a digital entertainment platform
+            created to bring fun, creativity and excitement
+            through interactive games.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 FUNVERSE | Digital Entertainment Zone</p>
+        <p>Created by Team FUNVERSE</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
